@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  gptwol-zh:
+    build: .
+    container_name: gptwol-chinese-test
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./data/db:/app/db
+    restart: unless-stopped
